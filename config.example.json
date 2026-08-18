@@ -1,0 +1,6 @@
+{
+  "brave_api_key": "",
+  "searxng_url": "",
+  "ollama_api_key": "",
+  "allow_ollama_web": false
+}

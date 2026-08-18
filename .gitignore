@@ -1,0 +1,7 @@
+# runtime state — never commit user data
+data/
+config.json
+*.log
+__pycache__/
+*.pyc
+.env
