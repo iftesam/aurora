@@ -1,4 +1,4 @@
-# Aurora — a self-hosted LLM platform that puts reasoning in code, not weights
+# Aurora: a self-hosted LLM platform that puts reasoning in code, not weights
 
 ![Python](https://img.shields.io/badge/python-3.10%2B-blue) ![Dependencies](https://img.shields.io/badge/runtime%20dependencies-zero-brightgreen) ![License](https://img.shields.io/badge/license-MIT-lightgrey) ![Backend](https://img.shields.io/badge/backend-stdlib%20only-orange)
 
